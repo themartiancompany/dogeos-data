@@ -38,7 +38,9 @@ This repository contains
 repository static binary data.
 
 - [Logos](
-     logos.md)
+    logos.md)
+- [Artworks](
+    artworks.md)
 
 ### License
 
