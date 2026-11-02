@@ -30,7 +30,11 @@ syncing the
 tags as
 [ur](
   https://github.com/themartiancompany/ur)
-free digital city landscape.
+free digital city landscape with
+[Goody](
+  Logos.md),
+the project's mascotte, on top
+of a glass building.
 
 <div
    align="center">
