@@ -21,7 +21,10 @@
 
 # DogeOS logos
 
-A square logo.
+A square logo displaying
+the text *DogeOS* with
+*Goody*, the project's
+mascotte.
 
 <div
    align="center">
@@ -34,7 +37,8 @@ A square logo.
   </a>
 </div>
 
-An horizontal logo.
+An horizontal logo
+same as above.
 
 <div
    align="center">
