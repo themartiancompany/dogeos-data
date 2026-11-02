@@ -26,6 +26,10 @@ the text *DogeOS* with
 *Goody*, the project's
 mascotte.
 
+Goody figures in DogeOS logo, in
+[artworks](
+  artworks.md).
+
 <div
    align="center">
   <a
@@ -49,6 +53,32 @@ same as above.
        width="500"
     />
   </a>
+</div>
+
+Other DogeOS mascottes are
+[Gurbuild](
+  https//github.com/themartiancompany/lur-data)
+
+<div
+   align="center">
+  <img
+     src="https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png"
+     width="500"
+     align="center"
+  />
+</div>
+
+and
+[Lurbased](
+  https//github.com/themartiancompany/lur-data).
+
+<div
+   align="center">
+  <img
+     src="https://raw.githubusercontent.com/themartiancompany/gur-data/9cae32a9f11bcaa0dc02d7c7c0ac6416efdfa214/lurbased.png"
+     width="500"
+     align="center"
+  />
 </div>
 
 ### License
