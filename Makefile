@@ -145,7 +145,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin" \
-	      "github:$(_GITHUB_NS)/$(_PROJECT)-docs" || \
+	      "github:$(_GITHUB_NS)/$(_PROJECT)-data" || \
 	true; \
 	git \
 	  -C \
