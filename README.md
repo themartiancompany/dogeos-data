@@ -19,12 +19,11 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
----
 
-title: "DogeOS Data"
-lang: en
 
----
+<title>
+  DogeOS data
+</title>
 
 # DogeOS Data
 
