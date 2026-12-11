@@ -85,7 +85,6 @@ build-doc:
 	# fi
 	cp \
 	  -r \
-	  "media" \
 	  $(DOCS_MD_FILES) \
 	  $(DOCS_RST_FILES) \
 	  $(PICS) \
