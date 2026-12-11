@@ -20,11 +20,6 @@
 [comment]: <> (for more details.)
 
 
-
-<title>
-  DogeOS data
-</title>
-
 # DogeOS Data
 
 <div
