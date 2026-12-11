@@ -98,7 +98,8 @@ build-doc:
 	  echo \
 	    "$${_msg[*]}"; \
 	  sed \
-	    "s/.md)/.html)/g" \
+	    "s/.md)/.html)/g;
+             s/.rst)/.html)/g" \
 	    -i \
 	    "$${PWD}/$${_file}"; \
 	  pandoc \
