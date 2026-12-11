@@ -44,6 +44,14 @@ DOCS_RST_FILES=\
   $(wildcard \
       *.rst)
 
+PICS=\
+  $(wildcard \
+      *.jpg) \
+  $(wildcard \
+      *.png) \
+  $(wildcard \
+      *.xcf)
+
 _INSTALL_FILE=\
   install \
     -vDm644
@@ -80,6 +88,7 @@ build-doc:
 	  "media" \
 	  $(DOCS_MD_FILES) \
 	  $(DOCS_RST_FILES) \
+	  $(PICS) \
 	  "build"; \
 	cd \
 	  build; \
@@ -126,7 +135,7 @@ build-gh-pages:
 	      "gh-pages" || \
 	git \
 	  clone \
-	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-docs" \
+	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-data" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
