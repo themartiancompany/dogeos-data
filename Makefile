@@ -165,7 +165,9 @@ build-gh-pages:
 	git \
 	  add \
 	    *".html" \
-	    "media"; \
+	    *".jpg" \
+	    *".png" \
+	    *".xcf"; \
 	git \
  	  commit \
 	    -a \
