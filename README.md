@@ -19,6 +19,18 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
+---
+title: "Ethereum Virtual Machine File System documentation"
+lang: en
+header-includes:
+  - '<meta property="og:title" content="DogeOS Data repository" />'
+  - '<meta property="og:description" content="DogeOS static binary data repository." />'
+  - '<meta property="og:url" content="https://themartiancompany/github.io/dogeos-data" />'
+  - '<meta property="og:image" content="https://raw.githubusercontent.com/themartiancompany/dogeos-data/c17f4d8ab98863c48d20e8d742861753278f2cc4/dogeos-landscape.png" />'
+  - '<meta property="og:image:width" content="1200" />'
+  - '<meta property="og:image:height" content="630" />'
+---
+
 # DogeOS Data
 
 <div
