@@ -51,3 +51,6 @@ of a glass building.
 
 DogeOS is developed by Pellegrino Prevete and released under the
 terms of the GNU Affero General Public License version 3.
+
+[Main page](
+  README.md)
