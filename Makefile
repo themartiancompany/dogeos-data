@@ -107,7 +107,7 @@ build-html:
 	  "$${PWD}/build/"*".tags" \
 	  "$${PWD}/build/"*".tags.html" \
 	  "$${PWD}/build/"*".md" \
-	  "$${PWD}/build/"*".rst"; \
+	  "$${PWD}/build/"*".rst"
 
 
 build-html-md-docutils:
@@ -261,7 +261,8 @@ publish-gh-pages:
 	  push \
 	    "origin" \
 	    "gh-pages" \
-	    --force
+	    --force || \
+	true
 
 uninstall: uninstall-man
 
