@@ -25,9 +25,9 @@
 <div
    align="center">
   <a
-     href="https://github.com/themartiancompany/dogeos">
+     href="dogeos.humaninstrumentalityproject.org">
     <img
-       src="https://raw.githubusercontent.com/themartiancompany/dogeos-data/c17f4d8ab98863c48d20e8d742861753278f2cc4/dogeos-landscape.png"
+       src="dogeos-landscape.png"
        width="500"
     />
   </a>
@@ -48,4 +48,6 @@ static binary data.
 ### License
 
 DogeOS is developed by Pellegrino Prevete and released under the
-terms of the GNU Affero General Public License version 3.
+terms of the
+[GNU Affero General Public License version 3](
+  COPYING).

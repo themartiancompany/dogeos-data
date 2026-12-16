@@ -71,7 +71,7 @@ build-html:
 	  "variables.rst" > \
 	  "build/variables.rst"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
-	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "true" ]]; then \
+	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
 	  _MAN_URL="$(_GHPAGES_HTTP_URL)"; \
 	fi; \
 	sed \
@@ -196,13 +196,6 @@ build-html-rst-pandoc:
 
 build-gh-pages:
 
-	make \
-	  build-html
-	git \
-	  init \
-	    "build" \
-	    --initial-branch \
-	      "gh-pages" || \
 	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
@@ -211,18 +204,26 @@ build-gh-pages:
 	    "build" || \
 	true; \
 	git \
+	  init \
+	    "build" \
+	    --initial-branch \
+	      "gh-pages" || \
+	true; \
+	make \
+	  build-html
+	git \
 	  -C \
 	    "build" \
 	  remote \
 	    add \
-	      "origin" \
+	      "origin-$(_GITHUB_NS)" \
 	      "github:$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" || \
 	true; \
 	git \
 	  -C \
 	    "build" \
 	  pull \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
 	true; \
 	cd \
@@ -259,9 +260,8 @@ publish-gh-pages:
 	  "build"; \
 	git \
 	  push \
-	    "origin" \
-	    "gh-pages" \
-	    --force || \
+	    "origin-$(_GITHUB_NS)" \
+	    "gh-pages" || \
 	true
 
 uninstall: uninstall-man
